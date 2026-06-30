@@ -1,0 +1,99 @@
+canonical_identifier: bkk:krp/KR5a0090/HFL/v1
+canonical_location: https://kanripo.org/bkk/KR5a0090/HFL/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 元始無量度人上品妙經內義
+  date: '2015-08-28 23:36:02.596801'
+  source:
+    repository: kanripo
+    path: KR5a0090
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+  edition:
+    short: HFL
+    label: 【正統道藏・涵芬樓版】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5a0090_000-HFL.yaml, hash: 'sha256:08ca3d4e313048bbc18df5d47084ec19a6472ed3f347a8aa04662c1b3d809370'}
+  - {seq: 1, filename: KR5a0090_001-HFL.yaml, hash: 'sha256:93bc10df091c8b04b8aa523f9f36b00a3032967115d939fe1d268fc3fe11b569'}
+  - {seq: 2, filename: KR5a0090_002-HFL.yaml, hash: 'sha256:30e0cea1d003e7ec03bd2e62052fa49a5db98b2c38fb2176ad5e14b611b33087'}
+  - {seq: 3, filename: KR5a0090_003-HFL.yaml, hash: 'sha256:980e2070085d5faa76e21521ffefb5b21533f5bf2991e35e0f34dabfc741d7ee'}
+  - {seq: 4, filename: KR5a0090_004-HFL.yaml, hash: 'sha256:c987eec0147a8b6a208fa30128a92bf368f37e3a90aa6914b3a00d0de6449797'}
+  - {seq: 5, filename: KR5a0090_005-HFL.yaml, hash: 'sha256:8f36fa0512982dda5677ad5d1ec44ea9deb5de025dba97e0e5ffbd97995e7a79'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5a0090_000-HFL.markers.yaml, hash: 'sha256:e8993b13232a96ed2e9229bc9078dfbb3f7ca900d58a664fe2ffab611ccaaa2f'}
+  - {seq: 1, role: markers, filename: assets/KR5a0090_001-HFL.markers.yaml, hash: 'sha256:0005517db43bd2ea3fad8ffd5806fa013f1f2b71d45e9b2d5f448e5c5cbb5247'}
+  - {seq: 2, role: markers, filename: assets/KR5a0090_002-HFL.markers.yaml, hash: 'sha256:809e7d105d29026490b7627f33d95c088a526a9a5ada529bd3743d27ee31ef01'}
+  - {seq: 3, role: markers, filename: assets/KR5a0090_003-HFL.markers.yaml, hash: 'sha256:757abe6797ad968319e986ea27d4cd48dfce16b4e6a705a2b5fbfea1025629ab'}
+  - {seq: 4, role: markers, filename: assets/KR5a0090_004-HFL.markers.yaml, hash: 'sha256:419e7e9157b0ba189f3b7ac195968cefcc913f847ef608cfab75a9dfb1c83f93'}
+  - {seq: 5, role: markers, filename: assets/KR5a0090_005-HFL.markers.yaml, hash: 'sha256:bc0402918caf044bb2ecbb321bf4ed9c72e550a6d47e33a6ce84e0f69038805d'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5a0090_HFL_000-001a
+    span:
+    - body
+    - 0
+    - 2338
+  label: juan 000
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR5a0090_HFL_001-001a
+    span:
+    - body
+    - 0
+    - 5737
+  label: juan 001
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR5a0090_HFL_002-001a
+    span:
+    - body
+    - 0
+    - 9417
+  label: juan 002
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR5a0090_HFL_003-001a
+    span:
+    - body
+    - 0
+    - 12423
+  label: juan 003
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR5a0090_HFL_004-001a
+    span:
+    - body
+    - 0
+    - 9355
+  label: juan 004
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR5a0090_HFL_005-001a
+    span:
+    - body
+    - 0
+    - 10234
+  label: juan 005
+  type: section
+  level: 1
+hash: sha256:75fb008456013b7fcf67bdab68263c3258c9d8b555f0a810b35205a02b43876b
